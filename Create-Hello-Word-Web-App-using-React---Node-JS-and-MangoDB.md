@@ -16,3 +16,8 @@ Check [mongodb](https://github.com/mongodb/homebrew-brew) for more info.
 6. show dbs
 7.use signatures // create a new collection/DB
 8. db.createCollection("guest_signatures") // create a collection DB table
+
+### 2. Create nodejs app
+
+1. run "npm init"
+
