@@ -1,4 +1,3 @@
-Welcome to the reactApp wiki!
-### install mongodb in Mac
+### 1. install mongodb in Mac
 brew install mongodb
 
